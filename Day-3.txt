@@ -1,0 +1,118 @@
+1.Print even number from 5 to 55
+
+
+public class EvenNumbers {
+    public static void main(String[] args) {
+        System.out.println("Even numbers from 5 to 55:");
+        for (int i = 5; i <= 55; i++) {
+            if (i % 2 == 0) {
+                System.out.print(i + " ");
+            }
+        }
+    }
+}
+
+
+
+
+2.multiplication table from 1 to 20(for user entered number)
+
+
+import java.util.Scanner;
+
+public class MultiplicationTable {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        System.out.println("Multiplication Table of " + num + ":");
+        for (int i = 1; i <= 20; i++) {
+            System.out.println(num + " x " + i + " = " + (num * i));
+        }
+    }
+}
+
+
+
+3.password retry system(using while loop+condition)
+
+
+
+import java.util.Scanner;
+
+public class PasswordRetry {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String correctPassword = "wolf123";  // You can change this
+        String inputPassword;
+        int attempts = 3;
+
+        while (attempts > 0) {
+            System.out.print("Enter password: ");
+            inputPassword = sc.nextLine();
+
+            if (inputPassword.equals(correctPassword)) {
+                System.out.println("Access Granted");
+                break;
+            } else {
+                attempts--;
+                if (attempts > 0)
+                    System.out.println("Wrong password! Attempts left: " + attempts);
+                else
+                    System.out.println("Access Denied Too many attempts!");
+            }
+        }
+    }
+}
+
+
+
+
+4.factorial of a number
+
+
+import java.util.Scanner;
+
+public class Factorial {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+        long fact = 1;
+
+        for (int i = 1; i <= num; i++) {
+            fact *= i;
+        }
+
+        System.out.println("Factorial of " + num + " = " + fact);
+    }
+}
+
+
+
+5.print all prime number between 1 and 10
+
+
+
+public class PrimeNumbers {
+    public static void main(String[] args) {
+        System.out.println("Prime numbers between 1 and 10:");
+
+        for (int i = 2; i <= 10; i++) {
+            boolean isPrime = true;
+
+            // check divisibility
+            for (int j = 2; j <= i / 2; j++) {
+                if (i % j == 0) {
+                    isPrime = false;
+                    break;
+                }
+            }
+
+            if (isPrime) {
+                System.out.print(i + " ");
+            }
+        }
+    }
+}
