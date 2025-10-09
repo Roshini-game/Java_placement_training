@@ -1,0 +1,216 @@
+1. Use nested loop to print square pattern 
+ eg : 
+* * * * 
+* * * * 
+* * * * 
+* * * * 
+
+
+public class SquarePattern {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 4; i++) {
+            for (int j = 1; j <= 4; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+
+
+
+
+
+2. Right-Angled Triangle
+eg :
+* 
+* * 
+* * * 
+* * * * 
+
+
+public class RightAngledTriangle {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 4; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+
+
+
+3. Inverted Triangle
+eg:
+* * * * * 
+* * * * 
+* * * 
+* * 
+* 
+
+
+public class InvertedTriangle {
+    public static void main(String[] args) {
+        for (int i = 5; i >= 1; i--) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+
+
+4. Number Pyramid
+eg:
+1 
+1 2 
+1 2 3 
+1 2 3 4 
+1 2 3 4 5
+
+
+
+public class NumberPyramid {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 5; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(j + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+
+5. Pyramid Pattern
+eg :
+    *
+   ***
+  *****
+ *******
+*********
+
+
+
+public class PyramidPattern {
+    public static void main(String[] args) {
+        int rows = 5;
+        for (int i = 1; i <= rows; i++) {
+            for (int s = i; s < rows; s++) {
+                System.out.print(" ");
+            }
+            for (int j = 1; j <= (2 * i - 1); j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+
+
+
+6.	Diamond Shapes
+
+
+
+public class DiamondShape {
+    public static void main(String[] args) {
+        int n = 5;
+        for (int i = 1; i <= n; i++) {
+            for (int s = i; s < n; s++) {
+                System.out.print(" ");
+            }
+            for (int j = 1; j <= (2 * i - 1); j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+        for (int i = n - 1; i >= 1; i--) {
+            for (int s = n; s > i; s--) {
+                System.out.print(" ");
+            }
+            for (int j = 1; j <= (2 * i - 1); j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+
+
+
+7.	Hollow Patterns
+
+
+
+public class HollowPyramid {
+    public static void main(String[] args) {
+        int rows = 5;
+        for (int i = 1; i <= rows; i++) {
+            for (int s = i; s < rows; s++) {
+                System.out.print(" ");
+            }
+            for (int j = 1; j <= (2 * i - 1); j++) {
+                if (j == 1 || j == (2 * i - 1) || i == rows)
+                    System.out.print("*");
+                else
+                    System.out.print(" ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+
+8.	Floyd’s Triangle
+
+
+
+public class FloydsTriangle {
+    public static void main(String[] args) {
+        int num = 1;
+        for (int i = 1; i <= 5; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(num + " ");
+                num++;
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+
+9.    Floyd’s Pyramid
+
+
+public class FloydsPyramid {
+    public static void main(String[] args) {
+        int n = 4; 
+        int num = 1;
+        for (int i = 1; i <= n; i++) {
+            for (int j = i; j < n; j++) {
+                System.out.print("  ");            }
+            for (int k = 1; k <= i; k++) {
+                System.out.print(num + "   ");
+                num++;
+            }
+            System.out.println();
+        }
+    }
+}
